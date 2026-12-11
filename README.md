@@ -1,5 +1,7 @@
 # ME1670 Perspective Trainer
 
+Live at [me1670.martinjacobson.com/perspective-trainer](https://me1670.martinjacobson.com/perspective-trainer/), served from a copy in `me2110/me1670-tutorials`. After a change here, clone or pull this repo beside the Pages checkout and run `publish_site.py --index-only` from `me2110/ME1670` (`src/clickthrough/`), which copies `index.html` in. This repo's own Pages address forwards there.
+
 A single-file web app for practicing 2-point perspective, built for ME1670 Introduction to Engineering Graphics & Design at Georgia Tech. Open `index.html` in any modern browser. Nothing to install, and no data leaves the page.
 
 ## Exercises
