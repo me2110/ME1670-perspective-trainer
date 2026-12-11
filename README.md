@@ -1,5 +1,7 @@
 # ME1670 Perspective Trainer
 
+> **Moved.** The ME1670 Perspective Trainer now lives in [me2110/me1670-tutorials](https://github.com/me2110/me1670-tutorials) at `perspective-trainer/`, served at [me1670.martinjacobson.com/perspective-trainer](https://me1670.martinjacobson.com/perspective-trainer/). Edit it there. This repo is archived for its history, and its Pages site (branch `gh-pages`) forwards to the new address.
+
 A single-file web app for practicing 2-point perspective, built for ME1670 Introduction to Engineering Graphics & Design at Georgia Tech. Open `index.html` in any modern browser. Nothing to install, and no data leaves the page.
 
 ## Exercises
